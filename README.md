@@ -14,7 +14,7 @@ As for my passion, I always love being in the good guy side - Driven to fight cy
 
 ## Objective(s)
 
-**Short Term**: Complete my BTL1 Certification 
+**Short Term**: Complete my 13Cubed - Investigating Linux Devices Certification 
 
 **Long Term**: Land an entry-level SOC analyst tier 1 job, or similar defensive roles and build a cyber security career
 
