@@ -32,7 +32,7 @@ As for my passion, I always love being in the good guy side - Driven to fight cy
 | Python | <a href="https://github.com/Kazu010101/Python-Project/tree/main">Python Projects|
 | Phishing Analysis | <a href="https://github.com/Kazu010101/Phishing-Analysis/blob/main/README.md">Phishing Flowchart, Artefact Table, Sample SOC Report |
 | Digital Forensic |  <a href="https://github.com/Kazu010101/Cyber-Security-Articles/blob/main/how-to-resurrect-the-dead.md">Article: How to Resurrect the Dead: Windows Registry Recovery Guide| 
-| Networking (CCNA) | |
+| Networking (CCNA) | <a href="https://github.com/Kazu010101/CCNA_Capstone_Redgum_Perimeter_Security">Securing Redgum Pty Ltd: a Two-Site Network Perimeter - CCNA Capstone|
 
 ## Certifications
 <div>
