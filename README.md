@@ -52,7 +52,7 @@ I enjoy being on the defensive side: fighting cybercrime, protecting digital ass
 
 | Category | Tools |
 |----------|-------|
-| **SIEM** | ![Splunk](https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white) ![Elastic](https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white) |
+| **SIEM** | ![Splunk](https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white) |
 | **DFIR: Acquisition & Triage** | ![KAPE](https://img.shields.io/badge/-KAPE-2E3440?&style=for-the-badge) ![FTK Imager](https://img.shields.io/badge/-FTK%20Imager-1F4E79?&style=for-the-badge) |
 | **DFIR: Analysis** | ![EZ Tools](https://img.shields.io/badge/-Eric%20Zimmerman's%20Tools-6A1B9A?&style=for-the-badge) ![Registry Explorer](https://img.shields.io/badge/-Registry%20Explorer-6A1B9A?&style=for-the-badge) ![EvtxECmd](https://img.shields.io/badge/-EvtxECmd-6A1B9A?&style=for-the-badge) ![SrumECmd](https://img.shields.io/badge/-SrumECmd-6A1B9A?&style=for-the-badge) ![Autopsy](https://img.shields.io/badge/-Autopsy-37474F?&style=for-the-badge) ![Volatility](https://img.shields.io/badge/-Volatility-B71C1C?&style=for-the-badge) ![Plaso](https://img.shields.io/badge/-Plaso%20%2F%20log2timeline-455A64?&style=for-the-badge) |
 | **Network Security** | ![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white) ![Snort](https://img.shields.io/badge/-Snort-E53935?&style=for-the-badge) ![pfSense](https://img.shields.io/badge/-pfSense-212121?&style=for-the-badge&logo=pfsense&logoColor=white) ![Cisco Packet Tracer](https://img.shields.io/badge/-Cisco%20Packet%20Tracer-1BA0D7?&style=for-the-badge&logo=Cisco&logoColor=white) |
