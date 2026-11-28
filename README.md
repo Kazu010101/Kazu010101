@@ -5,13 +5,13 @@
 
 Associate Cyber Security Analyst focused on **SOC operations, digital forensics and incident response (DFIR), log analysis and threat intelligence**. I've been studying IT and cyber security since 2024, with hands-on work in SIEM monitoring, Windows and Linux forensic artefacts, network configuration (CCNA) and evidence-based reporting.
 
-Before cyber security, I worked in operations-heavy roles: leading a 24/7 content moderation team handling real-time risk, and performing AUSTRAC AML/CTF due diligence as a foreign exchange teller. That background shaped how I work. Follow the playbook, document clearly, and own the accuracy of the result.
+Before cyber security, I worked in operations-heavy roles: leading a 24/7 content moderation team handling real-time risk and business support roles.. Currently, I perform AUSTRAC AML/CTF due diligence as a foreign exchange teller. That background shaped how I work. Follow the playbook, document clearly, and strive for the accuracy of the result.
 
 I enjoy being on the defensive side: fighting cybercrime, protecting digital assets, and turning raw data into clear, defensible conclusions.
 
 ## Objectives
 
-**Short Term:** Complete 13Cubed *Investigating Windows Endpoints* and its capstone investigation (Trouble at ACME)  
+**Short Term:** Complete 13Cubed *Investigating Windows Endpoints* capstone investigation (Trouble at ACME)  
 **Long Term:** Land an entry-level SOC Analyst (Tier 1) or DFIR role and build a long-term career in defensive security  
 **Always:** Keep learning, building and publishing
 
